@@ -1,6 +1,6 @@
 {
   "pe_ttm": {
-    "value": 32.2318,
+    "value": 31.9077,
     "threshold": 60,
     "unit": "倍",
     "status": "normal",
@@ -29,8 +29,8 @@
     ],
     "collected_at": "2026-10-29 10:26:04",
     "data_source": "wind_mcp index_data.get_index_fundamentals (881003.WI 万得全A除金融石化)",
-    "value_date": "2026-11-30",
-    "data_date": "2026-11-30",
+    "value_date": "2026-12-01",
+    "data_date": "2026-12-01",
     "value_note": "万得全A(除金融、石油石化) PE-TTM，Wind 每日自动采集（SCF collect_pe_daily）。数据日 2026-10-28，近10年历史分位 69.39%（1685/2428）。2026-10-29 10:23 手工补 10-27(32.7365)、10-28(33.2735) 两个交易日（每日 15:00 自动任务 10-27 起漏跑）。",
     "reference_wind_all_a": {
       "value": 21.8,
@@ -43,11 +43,11 @@
       "date": "2026-08-03",
       "note": "全市场PE(TTM)，来源：东方财富每日解盘"
     },
-    "percentile": 62.2579,
+    "percentile": 60.9394,
     "distance_to_top": 35.8,
     "value_source": "wind",
-    "percentile_window": "近10年·1512/2428",
-    "note": "万得全A(除金融、石油石化) PE-TTM，Wind 每日自动采集（SCF collect_pe_daily）。数据日 2026-11-30，近10年历史分位 62.26%（近10年·1512/2428）。序列已是最新，本次未重复写入。"
+    "percentile_window": "近10年·1480/2428",
+    "note": "万得全A(除金融、石油石化) PE-TTM，Wind 每日自动采集（SCF collect_pe_daily）。数据日 2026-12-01，近10年历史分位 60.94%（近10年·1480/2428）。本次已写入新交易日。"
   },
   "new_accounts": {
     "value": 150.06,
@@ -121,7 +121,7 @@
   "margin_ratio": {
     "value": 2.43,
     "margin_balance": 21543.3,
-    "float_mv": 886662.9,
+    "float_mv": 886663.0,
     "trade_ratio": null,
     "threshold": 3,
     "unit": "%",
@@ -386,7 +386,7 @@
     "rqye": 300.1,
     "liangrong_total": 26575.4,
     "margin_balance_date": "2026-11-30",
-    "note": "融资余额占流通市值=融资余额/流通市值×100。融资余额21543.3亿（东方财富数据中心，4492只标的求和，数据日2026-11-30）/流通市值886662.9亿（与换手率同口径）。SCF 自动抓取。"
+    "note": "融资余额占流通市值=融资余额/流通市值×100。融资余额21543.3亿（东方财富数据中心，4492只标的求和，数据日2026-11-30）/流通市值886663.0亿（与换手率同口径）。SCF 自动抓取。"
   },
   "fund_shares": {
     "value": 264.87,
@@ -443,7 +443,7 @@
   "turnover_rate": {
     "value": 1.6579,
     "total_amount": 18995.6,
-    "float_mv": 886662.9,
+    "float_mv": 886663.0,
     "threshold": 3,
     "unit": "%",
     "status": "normal",
@@ -787,9 +787,9 @@
     ],
     "collected_at": "2026-08-26 15:31:03",
     "data_source": "wind_edb_Y0136582 (万得全A换手率，周平均日换手率)",
-    "total_mv": 1007190.7,
+    "total_mv": 1007190.9,
     "data_date": "2026-12-01",
-    "note": "口径：**万得全A 周平均日换手率**（近5个交易日均值，区间 20261125~20261201，Wind EDB Y0136582）；同日沪深口径参考 2.14%。同日沪深两市参考：成交额18995.6亿（沪8873.0亿+深10122.7亿）、流通市值886662.9亿。数据源：Wind EDB Y0136582（万得全A指数:换手率），交易日2026-12-01，SCF 2026-12-01 自动抓取。",
+    "note": "口径：**万得全A 周平均日换手率**（近5个交易日均值，区间 20261125~20261201，Wind EDB Y0136582）；同日沪深口径参考 2.14%。同日沪深两市参考：成交额18995.6亿（沪8873.0亿+深10122.7亿）、流通市值886663.0亿。数据源：Wind EDB Y0136582（万得全A指数:换手率），交易日2026-12-01，SCF 2026-12-02 自动抓取。",
     "corrections": [
       "2026-08-15 修正：原「2026-08-14: 2.55%/25509.2亿」实为 08-13 数据错记，已删除；原「2026-08-15: 2.14%/21428.4亿」实为 08-14 数据（08-15 为周六无交易），已归位到 08-14。"
     ],
@@ -988,9 +988,9 @@
     "y10": 4.936,
     "y2": 4.7493,
     "y30": 5.3109,
-    "y3m": 4.2601,
+    "y3m": 4.3201,
     "spread_2s10s_bp": 18.7,
-    "spread_10y3m_bp": 67.6,
+    "spread_10y3m_bp": 61.6,
     "status": "warning",
     "spread_status": "warning",
     "y30_status": "warning",
@@ -1002,7 +1002,7 @@
     "threshold_desc": "10Y-2Y利差<0即倒挂(衰退预警)；0~+25bp走平(周期后期预警)；>=+25bp为健康正斜率。30Y收益率≥5.0%接近历史极值(预警)、≥5.5%突破历史极值(危险)，长端高位属逃顶风险因素。",
     "threshold_type": "qualitative",
     "data_source": "sina bond.finance.sina.com.cn (daily close)",
-    "data_date": "2026-11-30",
+    "data_date": "2026-12-01",
     "history": [
       {
         "date": "2026-08-07",
@@ -1255,60 +1255,64 @@
       {
         "date": "2026-11-30",
         "value": 18.7
+      },
+      {
+        "date": "2026-12-01",
+        "value": 18.7
       }
     ],
-    "note": "美债10Y-2Y利差 +18.7bp（2026-11-30：10Y=4.936%、2Y=4.749%、30Y=5.311%），曲线正斜率、未倒挂。10Y-3M利差 +67.6bp。30Y风险：30Y=5.311% 接近历史极值(参考5.18%@2023-10)→预警",
+    "note": "美债10Y-2Y利差 +18.7bp（2026-12-01：10Y=4.936%、2Y=4.749%、30Y=5.311%），曲线正斜率、未倒挂。10Y-3M利差 +61.6bp。30Y风险：30Y=5.311% 接近历史极值(参考5.18%@2023-10)→预警",
     "health_ref": "健康利差结构=正斜率且走陡（10Y>2Y，利差一般+50~+150bp）。走平(0~+25bp)是周期后期预警；倒挂(<0)自1955年以来领先每次美国衰退6-18个月。倒挂后快速'再陡峭'(回正穿零)往往预示衰退临近/启动。",
     "sources": [
       "Sina Finance - US Treasury Yield (bond.finance.sina.com.cn)",
       "Federal Reserve / U.S. Treasury"
     ],
-    "evaluated_at": "2026-11-30",
+    "evaluated_at": "2026-12-01",
     "refresh_mode": "auto_sina",
     "refresh_note": "新浪财经美债收益率每日收盘（国内可达、腾讯云直连），覆盖 2Y/10Y/30Y/3M，自动算利差，无需海外中继。"
   },
   "national_team_etf": {
-    "value": -11.7,
+    "value": 8.8,
     "unit": "亿元（今日净申赎）",
     "status": "normal",
     "trend": "steady",
     "threshold_type": "quantitative",
     "threshold_desc": "当日放量（池成交额≥60日均值1.5倍）且净申赎绝对值日度分位≥P80 = 异动；异动且净赎回→预警（≥P95→危险）；放量净申购=托底、正常",
     "data_date": "2026-12-01",
-    "vol_x_today": 1.72,
-    "net_today_pct": 13.6,
-    "is_spike": true,
+    "vol_x_today": 1.34,
+    "net_today_pct": 10.4,
+    "is_spike": false,
     "is_anomaly": false,
-    "anomaly_level": "spike_only",
+    "anomaly_level": null,
     "today_top": [
       {
-        "code": "159952",
-        "name": "创业板ETF广发",
-        "flow_yi": -5.1,
-        "du_yi": -3.35
+        "code": "588080",
+        "name": "科创50ETF易方达",
+        "flow_yi": 31.6,
+        "du_yi": 22.26
       },
       {
-        "code": "159845",
-        "name": "华夏中证1000ETF",
-        "flow_yi": -4.4,
-        "du_yi": -1.71
+        "code": "510500",
+        "name": "中证500ETF南方",
+        "flow_yi": -19.7,
+        "du_yi": -3.0
       },
       {
-        "code": "159922",
-        "name": "中证500ETF嘉实",
-        "flow_yi": -1.3,
-        "du_yi": -0.49
+        "code": "510300",
+        "name": "沪深300ETF华泰柏瑞",
+        "flow_yi": 18.3,
+        "du_yi": 4.39
       }
     ],
-    "net_sub_1w_yi": 789.94,
-    "net_sub_1m_yi": 5215.46,
-    "net_sub_3m_yi": 6788.47,
-    "net_sub_1y_yi": -8006.71,
-    "net_sub_1y_yi_shares": -1353.56,
+    "net_sub_1w_yi": 810.43,
+    "net_sub_1m_yi": 5235.95,
+    "net_sub_3m_yi": 6808.96,
+    "net_sub_1y_yi": -7986.22,
+    "net_sub_1y_yi_shares": -1331.91,
     "vol_spike_threshold": 1.5,
-    "vol_spike_days_1y": 48,
-    "vol_spike_flow_1y": -6249.04,
-    "hold_amount_yi_est": 8210.0,
+    "vol_spike_days_1y": 47,
+    "vol_spike_flow_1y": -6237.35,
+    "hold_amount_yi_est": 8211.0,
     "hold_amount_trillion_est": 0.821,
     "hold_amount_yi_disclosed": 15035.0,
     "hold_report_date": "2025-12-31",
@@ -2033,7 +2037,7 @@
       },
       {
         "date": "2026-12-01",
-        "value": -11.69
+        "value": 8.8
       }
     ],
     "daily": [
@@ -2172,30 +2176,30 @@
       },
       {
         "date": "2026-12-01",
-        "du": -5.75,
-        "flow": -11.69,
-        "amt": 697.85,
-        "vol_x": 1.72
+        "du": 15.9,
+        "flow": 8.8,
+        "amt": 542.61,
+        "vol_x": 1.34
       }
     ],
-    "collected_at": "2026-12-01 10:00:47",
+    "collected_at": "2026-12-02 00:00:35",
     "data_source": "腾讯行情 qt.gtimg.cn（总份额/成交额/均价）+ 基金定期报告披露比例",
-    "note": "今日放量 1.72x，但净申赎仅 -12 亿（日度分位 14%）—— 多为二级市场换手，不算国家队动作。今日净申赎（份额变化×成交均价）：-12 亿元（-5.8 亿份），主要 创业板ETF广发 -5 亿、华夏中证1000ETF -4 亿、中证500ETF嘉实 -1 亿。近一年累计 -8007 亿元、放量日 48 天贡献 -6249 亿（背景参考）。持仓为推算值（最新披露比例×当前份额×价，锚点 2025-12-31），比例半年一更、非实时。"
+    "note": "今日成交额 1.34x，无异常放量。今日净申赎（份额变化×成交均价）：+9 亿元（+15.9 亿份），主要 科创50ETF易方达 +32 亿、中证500ETF南方 -20 亿、沪深300ETF华泰柏瑞 +18 亿。近一年累计 -7986 亿元、放量日 47 天贡献 -6237 亿（背景参考）。持仓为推算值（最新披露比例×当前份额×价，锚点 2025-12-31），比例半年一更、非实时。"
   },
   "_meta": {
-    "collected_at": "2026-12-01 18:00:51",
-    "date": "2026-12-01",
+    "collected_at": "2026-12-02 08:00:37",
+    "date": "2026-12-02",
     "source_policy": "凡从媒体/资讯获得的数据，必须在 sources 写明可核验的信息源与日期，并在 source_links 给出原始链接；链接须实际检索到并验证可达，禁止凭记忆拼写。口径与已有值不一致的来源不得用于更新，只能在 sources 里作为「未采用/口径不可比」说明保留。"
   },
   "_scoring": {
-    "score": 36.6,
+    "score": 36.4,
     "max_score": 100,
     "overall_status": "normal",
     "details": {
       "pe_ttm": {
-        "score": 16.1,
+        "score": 16.0,
         "weight": 30,
-        "ratio": 0.537,
+        "ratio": 0.532,
         "status": "normal"
       },
       "new_accounts": {
