@@ -4,10 +4,10 @@
   "metric": "市盈率(TTM)",
   "unit": "倍",
   "start_date": "2006-01-04",
-  "end_date": "2026-12-04",
-  "count": 5072,
+  "end_date": "2026-12-07",
+  "count": 5073,
   "source": "Wind index_data.get_index_fundamentals（SCF 每日自动，881003.WI）",
-  "retrieved_at": "2026-12-04 18:00:38",
+  "retrieved_at": "2026-12-07 18:00:26",
   "data": [
     {
       "date": "2006-01-04",
@@ -20296,12 +20296,16 @@
     {
       "date": "2026-12-04",
       "pe": 31.3042
+    },
+    {
+      "date": "2026-12-07",
+      "pe": 31.072
     }
   ],
   "latest": {
-    "date": "2026-12-04",
-    "pe": 31.3042
+    "date": "2026-12-07",
+    "pe": 31.072
   },
-  "percentile": 58.402,
-  "percentile_window": "近10年·1419/2429"
+  "percentile": 57.4784,
+  "percentile_window": "近10年·1396/2428"
 }
