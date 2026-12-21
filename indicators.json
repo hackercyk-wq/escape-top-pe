@@ -1,6 +1,6 @@
 {
   "pe_ttm": {
-    "value": 31.561,
+    "value": 31.8027,
     "threshold": 60,
     "unit": "倍",
     "status": "normal",
@@ -29,8 +29,8 @@
     ],
     "collected_at": "2026-10-29 10:26:04",
     "data_source": "wind_mcp index_data.get_index_fundamentals (881003.WI 万得全A除金融石化)",
-    "value_date": "2026-12-18",
-    "data_date": "2026-12-18",
+    "value_date": "2026-12-21",
+    "data_date": "2026-12-21",
     "value_note": "万得全A(除金融、石油石化) PE-TTM，Wind 每日自动采集（SCF collect_pe_daily）。数据日 2026-10-28，近10年历史分位 69.39%（1685/2428）。2026-10-29 10:23 手工补 10-27(32.7365)、10-28(33.2735) 两个交易日（每日 15:00 自动任务 10-27 起漏跑）。",
     "reference_wind_all_a": {
       "value": 21.8,
@@ -43,11 +43,11 @@
       "date": "2026-08-03",
       "note": "全市场PE(TTM)，来源：东方财富每日解盘"
     },
-    "percentile": 60.1318,
+    "percentile": 61.0218,
     "distance_to_top": 35.8,
     "value_source": "wind",
-    "percentile_window": "近10年·1461/2429",
-    "note": "万得全A(除金融、石油石化) PE-TTM，Wind 每日自动采集（SCF collect_pe_daily）。数据日 2026-12-18，近10年历史分位 60.13%（近10年·1461/2429）。序列已是最新，本次未重复写入。"
+    "percentile_window": "近10年·1482/2428",
+    "note": "万得全A(除金融、石油石化) PE-TTM，Wind 每日自动采集（SCF collect_pe_daily）。数据日 2026-12-21，近10年历史分位 61.02%（近10年·1482/2428）。本次已写入新交易日。"
   },
   "new_accounts": {
     "value": 201.28,
@@ -121,9 +121,9 @@
     ]
   },
   "margin_ratio": {
-    "value": 2.5,
-    "margin_balance": 21867.8,
-    "float_mv": 875921.6,
+    "value": 2.47,
+    "margin_balance": 21803.3,
+    "float_mv": 881871.4,
     "trade_ratio": null,
     "threshold": 3,
     "unit": "%",
@@ -433,14 +433,18 @@
       {
         "date": "2026-12-17",
         "value": 21867.8
+      },
+      {
+        "date": "2026-12-18",
+        "value": 21803.3
       }
     ],
     "collected_at": "2026-08-26 15:31:03",
     "data_source": "eastmoney_datacenter (融资余额) + 换手率同口径流通市值",
-    "rqye": 289.1,
+    "rqye": 285.5,
     "liangrong_total": 26575.4,
-    "margin_balance_date": "2026-12-17",
-    "note": "融资余额占流通市值=融资余额/流通市值×100。融资余额21867.8亿（东方财富数据中心，4493只标的求和，数据日2026-12-17）/流通市值875921.6亿（与换手率同口径）。SCF 自动抓取。"
+    "margin_balance_date": "2026-12-18",
+    "note": "融资余额占流通市值=融资余额/流通市值×100。融资余额21803.3亿（东方财富数据中心，4494只标的求和，数据日2026-12-18）/流通市值881871.4亿（与换手率同口径）。SCF 自动抓取。"
   },
   "fund_shares": {
     "value": 264.87,
@@ -495,9 +499,9 @@
     "caliber_note": "口径（2026-09-17 起）：**权益类基金 = 股票基金 + 混合基金**，**剔除货币市场基金与债券基金**（货币/债券增长反映避险资金，与居民入市热情无关）。指标值 = 权益类份额单月净变动。数据取自中基协官网 PDF「公募基金市场数据」表。"
   },
   "turnover_rate": {
-    "value": 1.3059,
-    "total_amount": 13466.4,
-    "float_mv": 875921.6,
+    "value": 1.2657,
+    "total_amount": 13598.9,
+    "float_mv": 881871.4,
     "threshold": 3,
     "unit": "%",
     "status": "normal",
@@ -902,13 +906,18 @@
         "date": "2026-12-18",
         "value": 1.3059,
         "amount": 13466.4
+      },
+      {
+        "date": "2026-12-21",
+        "value": 1.2657,
+        "amount": 13598.9
       }
     ],
     "collected_at": "2026-08-26 15:31:03",
     "data_source": "wind_edb_Y0136582 (万得全A换手率，周平均日换手率)",
-    "total_mv": 994671.9,
-    "data_date": "2026-12-18",
-    "note": "口径：**万得全A 周平均日换手率**（近5个交易日均值，区间 20261214~20261218，Wind EDB Y0136582）；同日沪深口径参考 1.54%。同日沪深两市参考：成交额13466.4亿（沪6204.3亿+深7262.2亿）、流通市值875921.6亿。数据源：Wind EDB Y0136582（万得全A指数:换手率），交易日2026-12-18，SCF 2026-12-21 自动抓取。",
+    "total_mv": 1000945.4,
+    "data_date": "2026-12-21",
+    "note": "口径：**万得全A 周平均日换手率**（近5个交易日均值，区间 20261215~20261221，Wind EDB Y0136582）；同日沪深口径参考 1.54%。同日沪深两市参考：成交额13598.9亿（沪6164.2亿+深7434.7亿）、流通市值881871.4亿。数据源：Wind EDB Y0136582（万得全A指数:换手率），交易日2026-12-21，SCF 2026-12-21 自动抓取。",
     "corrections": [
       "2026-08-15 修正：原「2026-08-14: 2.55%/25509.2亿」实为 08-13 数据错记，已删除；原「2026-08-15: 2.14%/21428.4亿」实为 08-14 数据（08-15 为周六无交易），已归位到 08-14。"
     ],
@@ -1450,57 +1459,53 @@
     "refresh_note": "新浪财经美债收益率每日收盘（国内可达、腾讯云直连），覆盖 2Y/10Y/30Y/3M，自动算利差，无需海外中继。"
   },
   "national_team_etf": {
-    "value": 133.8,
+    "value": 0.4,
     "unit": "亿元（今日净申赎）",
     "status": "normal",
     "trend": "steady",
     "threshold_type": "quantitative",
     "threshold_desc": "当日放量（池成交额≥60日均值1.5倍）且净申赎绝对值日度分位≥P80 = 异动；异动且净赎回→预警（≥P95→危险）；放量净申购=托底、正常",
-    "data_date": "2026-12-18",
-    "vol_x_today": 1.14,
-    "net_today_pct": 75.6,
+    "data_date": "2026-12-21",
+    "vol_x_today": 1.12,
+    "net_today_pct": 0.8,
     "is_spike": false,
     "is_anomaly": false,
     "anomaly_level": null,
     "today_top": [
       {
-        "code": "510300",
-        "name": "沪深300ETF华泰柏瑞",
-        "flow_yi": 112.8,
-        "du_yi": 27.68
+        "code": "159952",
+        "name": "创业板ETF广发",
+        "flow_yi": 6.0,
+        "du_yi": 4.2
       },
       {
-        "code": "512500",
-        "name": "华夏中证500ETF",
-        "flow_yi": 27.9,
-        "du_yi": 7.51
+        "code": "159845",
+        "name": "华夏中证1000ETF",
+        "flow_yi": -3.4,
+        "du_yi": -1.32
       },
       {
-        "code": "588080",
-        "name": "科创50ETF易方达",
-        "flow_yi": 15.6,
-        "du_yi": 11.28
+        "code": "159922",
+        "name": "中证500ETF嘉实",
+        "flow_yi": -2.2,
+        "du_yi": -0.83
       }
     ],
-    "net_sub_1w_yi": 508.87,
-    "net_sub_1m_yi": 2291.32,
-    "net_sub_3m_yi": 7855.5,
-    "net_sub_1y_yi": -6845.66,
-    "net_sub_1y_yi_shares": -849.8,
+    "net_sub_1w_yi": 438.04,
+    "net_sub_1m_yi": 1889.92,
+    "net_sub_3m_yi": 7880.24,
+    "net_sub_1y_yi": -6821.61,
+    "net_sub_1y_yi_shares": -838.26,
     "vol_spike_threshold": 1.5,
     "vol_spike_days_1y": 47,
     "vol_spike_flow_1y": -6199.63,
-    "hold_amount_yi_est": 8740.0,
+    "hold_amount_yi_est": 8735.0,
     "hold_amount_trillion_est": 0.874,
     "hold_amount_yi_disclosed": 15035.0,
     "hold_report_date": "2025-12-31",
     "hold_is_estimate": true,
     "core_etf_count": 17,
     "history": [
-      {
-        "date": "2026-03-17",
-        "value": 23.49
-      },
       {
         "date": "2026-03-18",
         "value": 14.58
@@ -2216,16 +2221,13 @@
       {
         "date": "2026-12-18",
         "value": 133.78
+      },
+      {
+        "date": "2026-12-21",
+        "value": 0.41
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-23",
-        "du": 119.97,
-        "flow": 401.81,
-        "amt": 471.26,
-        "vol_x": 1.29
-      },
       {
         "date": "2026-11-24",
         "du": 4.67,
@@ -2358,26 +2360,33 @@
         "flow": 133.78,
         "amt": 510.73,
         "vol_x": 1.14
+      },
+      {
+        "date": "2026-12-21",
+        "du": 2.69,
+        "flow": 0.41,
+        "amt": 504.69,
+        "vol_x": 1.12
       }
     ],
-    "collected_at": "2026-12-21 00:00:20",
+    "collected_at": "2026-12-21 10:00:44",
     "data_source": "腾讯行情 qt.gtimg.cn（总份额/成交额/均价）+ 基金定期报告披露比例",
-    "note": "今日成交额 1.14x，无异常放量。今日净申赎（份额变化×成交均价）：+134 亿元（+40.8 亿份），主要 沪深300ETF华泰柏瑞 +113 亿、华夏中证500ETF +28 亿、科创50ETF易方达 +16 亿。近一年累计 -6846 亿元、放量日 47 天贡献 -6200 亿（背景参考）。持仓为推算值（最新披露比例×当前份额×价，锚点 2025-12-31），比例半年一更、非实时。"
+    "note": "今日成交额 1.12x，无异常放量。今日净申赎（份额变化×成交均价）：+0 亿元（+2.7 亿份），主要 创业板ETF广发 +6 亿、华夏中证1000ETF -3 亿、中证500ETF嘉实 -2 亿。近一年累计 -6822 亿元、放量日 47 天贡献 -6200 亿（背景参考）。持仓为推算值（最新披露比例×当前份额×价，锚点 2025-12-31），比例半年一更、非实时。"
   },
   "_meta": {
-    "collected_at": "2026-12-21 08:00:24",
+    "collected_at": "2026-12-21 18:00:48",
     "date": "2026-12-21",
     "source_policy": "凡从媒体/资讯获得的数据，必须在 sources 写明可核验的信息源与日期，并在 source_links 给出原始链接；链接须实际检索到并验证可达，禁止凭记忆拼写。口径与已有值不一致的来源不得用于更新，只能在 sources 里作为「未采用/口径不可比」说明保留。"
   },
   "_scoring": {
-    "score": 30.5,
+    "score": 30.6,
     "max_score": 100,
     "overall_status": "normal",
     "details": {
       "pe_ttm": {
-        "score": 15.8,
+        "score": 15.9,
         "weight": 30,
-        "ratio": 0.526,
+        "ratio": 0.53,
         "status": "normal"
       },
       "new_accounts": {
