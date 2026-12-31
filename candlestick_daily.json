@@ -1,13 +1,13 @@
 {
-  "data_date": "2026-12-30",
-  "updated_at": "2026/12/31 00:00:12",
+  "data_date": "2026-12-31",
+  "updated_at": "2026/12/31 10:00:23",
   "source": "新浪财经/腾讯财经 日K线（蜡烛图skill patterns.py 计算）",
   "report_url": "https://a87e04ef15ee40c68e59430b487d9294.app.codebuddy.work/",
   "window": 30,
-  "bullish": 6,
+  "bullish": 10,
   "bearish": 0,
-  "strong": 1,
-  "dominant_patterns": "看涨捉腰带线×3、红三兵×2、塔形底部×1",
+  "strong": 3,
+  "dominant_patterns": "看涨捉腰带线×5、塔形底部×3、红三兵×2",
   "indices": [
     "上证指数",
     "深证成指",
